@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "total_races": 23,
- "generated_at": "2026-12-06T19:20:43+00:00",
+ "generated_at": "2026-12-07T06:18:56+00:00",
  "f1_points": [
   25.0,
   18.0,
@@ -23,7 +23,7 @@
      "key": "4a80de80-11a4-11f1-bd50-f12b35c615d5-0-231782919:1",
      "name": "Miriana Tota",
      "team": "Must be theeee...water",
-     "official": 5269.0,
+     "official": 5344.0,
      "titles": {
       "fantasy": [
        2026
@@ -37,7 +37,7 @@
      "key": "56a7c1ea-1174-11f1-82b5-b37f1d54e5d0-0-203609872:1",
      "name": "Marco Tondolo",
      "team": "Scuseria Ferracci",
-     "official": 5127.0,
+     "official": 5207.0,
      "titles": {
       "fantasy": [
        2024
@@ -46,20 +46,20 @@
      }
     },
     {
-     "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-     "name": "Francesco Novia",
-     "team": "Problemi problemii",
-     "official": 5096.0,
+     "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
+     "name": "Anita Bruschi",
+     "team": "Stardust Crusaders",
+     "official": 5165.0,
      "titles": {
       "fantasy": [],
       "f1": []
      }
     },
     {
-     "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
-     "name": "Anita Bruschi",
-     "team": "Stardust Crusaders",
-     "official": 5095.0,
+     "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+     "name": "Francesco Novia",
+     "team": "Problemi problemii",
+     "official": 5156.0,
      "titles": {
       "fantasy": [],
       "f1": []
@@ -69,7 +69,7 @@
      "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
      "name": "Giuseppe Campana",
      "team": "Ales(mo)!",
-     "official": 4816.0,
+     "official": 4889.0,
      "titles": {
       "fantasy": [],
       "f1": []
@@ -79,7 +79,7 @@
      "key": "61340bae-117a-11f1-813b-35115d49f57d-0-156161074:1",
      "name": "Gianfranco Salvemini",
      "team": "Piloti Parastatali",
-     "official": 4712.0,
+     "official": 4777.0,
      "titles": {
       "fantasy": [
        2025
@@ -91,7 +91,7 @@
      "key": "fb8b0a90-1175-11f1-a3fa-87fe5ee26551-0-178269622:1",
      "name": "Francesco De Lucia",
      "team": "Pagurini di CiccioDeLucia",
-     "official": 4685.0,
+     "official": 4737.0,
      "titles": {
       "fantasy": [],
       "f1": []
@@ -101,7 +101,7 @@
      "key": "77c68d94-1583-11f1-af1a-8b3951234cf3-0-169376748:1",
      "name": "Pasquale Miani",
      "team": "Checcoglione Racing",
-     "official": 4612.0,
+     "official": 4671.0,
      "titles": {
       "fantasy": [],
       "f1": []
@@ -111,7 +111,7 @@
      "key": "a5f1a9b4-1935-11f1-8584-91067885f997-0-232492641:1",
      "name": "Elisa Lops",
      "team": "Eliii ;)",
-     "official": 4488.0,
+     "official": 4550.0,
      "titles": {
       "fantasy": [],
       "f1": []
@@ -121,7 +121,7 @@
      "key": "94862ad6-199b-11f1-a02c-19558e7ce9a4-0-232604136:1",
      "name": "Davide Tota",
      "team": "FantaPrimo",
-     "official": 4195.0,
+     "official": 4261.0,
      "titles": {
       "fantasy": [],
       "f1": []
@@ -131,7 +131,7 @@
      "key": "b956b656-1175-11f1-a35e-39ea15b0f4ef-0-156161037:1",
      "name": "Phaelo Bean",
      "team": "Crêpe colLotus",
-     "official": 3460.0,
+     "official": 3513.0,
      "titles": {
       "fantasy": [],
       "f1": []
@@ -141,7 +141,7 @@
      "key": "7a3dba86-1176-11f1-bfd8-89ad6103548b-0-156160983:1",
      "name": "Alfonso U criminoil",
      "team": "L scuppioit",
-     "official": 3140.0,
+     "official": 3223.0,
      "titles": {
       "fantasy": [],
       "f1": []
@@ -177,18 +177,6 @@
        "tot_f1_prev": null
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 138.0,
-       "wk_pos": 12,
-       "wk_f1": 0.0,
-       "tot_fantasy": 138.0,
-       "tot_fantasy_pos": 12,
-       "tot_fantasy_prev": null,
-       "tot_f1": 0.0,
-       "tot_f1_pos": 12,
-       "tot_f1_prev": null
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 236.0,
        "wk_pos": 1,
@@ -198,6 +186,18 @@
        "tot_fantasy_prev": null,
        "tot_f1": 25.0,
        "tot_f1_pos": 1,
+       "tot_f1_prev": null
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 138.0,
+       "wk_pos": 12,
+       "wk_f1": 0.0,
+       "tot_fantasy": 138.0,
+       "tot_fantasy_pos": 12,
+       "tot_fantasy_prev": null,
+       "tot_f1": 0.0,
+       "tot_f1_pos": 12,
        "tot_f1_prev": null
       },
       {
@@ -327,18 +327,6 @@
        "tot_f1_prev": 8
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 337.0,
-       "wk_pos": 11,
-       "wk_f1": 0.0,
-       "tot_fantasy": 475.0,
-       "tot_fantasy_pos": 11,
-       "tot_fantasy_prev": 12,
-       "tot_f1": 0.0,
-       "tot_f1_pos": 12,
-       "tot_f1_prev": 12
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 346.0,
        "wk_pos": 10,
@@ -349,6 +337,18 @@
        "tot_f1": 26.0,
        "tot_f1_pos": 2,
        "tot_f1_prev": 1
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 337.0,
+       "wk_pos": 11,
+       "wk_f1": 0.0,
+       "tot_fantasy": 475.0,
+       "tot_fantasy_pos": 11,
+       "tot_fantasy_prev": 12,
+       "tot_f1": 0.0,
+       "tot_f1_pos": 12,
+       "tot_f1_prev": 12
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -477,18 +477,6 @@
        "tot_f1_prev": 5
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 199.0,
-       "wk_pos": 1,
-       "wk_f1": 25.0,
-       "tot_fantasy": 674.0,
-       "tot_fantasy_pos": 11,
-       "tot_fantasy_prev": 11,
-       "tot_f1": 25.0,
-       "tot_f1_pos": 7,
-       "tot_f1_prev": 12
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 180.0,
        "wk_pos": 4,
@@ -499,6 +487,18 @@
        "tot_f1": 38.0,
        "tot_f1_pos": 2,
        "tot_f1_prev": 2
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 199.0,
+       "wk_pos": 1,
+       "wk_f1": 25.0,
+       "tot_fantasy": 674.0,
+       "tot_fantasy_pos": 11,
+       "tot_fantasy_prev": 11,
+       "tot_f1": 25.0,
+       "tot_f1_pos": 7,
+       "tot_f1_prev": 12
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -627,18 +627,6 @@
        "tot_f1_prev": 4
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 164.0,
-       "wk_pos": 10,
-       "wk_f1": 1.0,
-       "tot_fantasy": 838.0,
-       "tot_fantasy_pos": 9,
-       "tot_fantasy_prev": 11,
-       "tot_f1": 26.0,
-       "tot_f1_pos": 9,
-       "tot_f1_prev": 7
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 175.0,
        "wk_pos": 7,
@@ -649,6 +637,18 @@
        "tot_f1": 44.0,
        "tot_f1_pos": 4,
        "tot_f1_prev": 2
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 164.0,
+       "wk_pos": 10,
+       "wk_f1": 1.0,
+       "tot_fantasy": 838.0,
+       "tot_fantasy_pos": 9,
+       "tot_fantasy_prev": 11,
+       "tot_f1": 26.0,
+       "tot_f1_pos": 9,
+       "tot_f1_prev": 7
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -777,18 +777,6 @@
        "tot_f1_prev": 3
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 292.0,
-       "wk_pos": 3,
-       "wk_f1": 15.0,
-       "tot_fantasy": 1130.0,
-       "tot_fantasy_pos": 7,
-       "tot_fantasy_prev": 9,
-       "tot_f1": 41.0,
-       "tot_f1_pos": 6,
-       "tot_f1_prev": 9
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 198.0,
        "wk_pos": 9,
@@ -799,6 +787,18 @@
        "tot_f1": 46.0,
        "tot_f1_pos": 5,
        "tot_f1_prev": 4
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 292.0,
+       "wk_pos": 3,
+       "wk_f1": 15.0,
+       "tot_fantasy": 1130.0,
+       "tot_fantasy_pos": 7,
+       "tot_fantasy_prev": 9,
+       "tot_f1": 41.0,
+       "tot_f1_pos": 6,
+       "tot_f1_prev": 9
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -927,18 +927,6 @@
        "tot_f1_prev": 4
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 170.0,
-       "wk_pos": 2,
-       "wk_f1": 18.0,
-       "tot_fantasy": 1300.0,
-       "tot_fantasy_pos": 6,
-       "tot_fantasy_prev": 7,
-       "tot_f1": 59.0,
-       "tot_f1_pos": 4,
-       "tot_f1_prev": 6
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 190.0,
        "wk_pos": 1,
@@ -949,6 +937,18 @@
        "tot_f1": 71.0,
        "tot_f1_pos": 2,
        "tot_f1_prev": 5
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 170.0,
+       "wk_pos": 2,
+       "wk_f1": 18.0,
+       "tot_fantasy": 1300.0,
+       "tot_fantasy_pos": 6,
+       "tot_fantasy_prev": 7,
+       "tot_f1": 59.0,
+       "tot_f1_pos": 4,
+       "tot_f1_prev": 6
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -1077,18 +1077,6 @@
        "tot_f1_prev": 6
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 99.0,
-       "wk_pos": 8,
-       "wk_f1": 4.0,
-       "tot_fantasy": 1399.0,
-       "tot_fantasy_pos": 6,
-       "tot_fantasy_prev": 6,
-       "tot_f1": 63.0,
-       "tot_f1_pos": 6,
-       "tot_f1_prev": 4
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 139.0,
        "wk_pos": 3,
@@ -1099,6 +1087,18 @@
        "tot_f1": 86.0,
        "tot_f1_pos": 2,
        "tot_f1_prev": 2
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 99.0,
+       "wk_pos": 8,
+       "wk_f1": 4.0,
+       "tot_fantasy": 1399.0,
+       "tot_fantasy_pos": 6,
+       "tot_fantasy_prev": 6,
+       "tot_f1": 63.0,
+       "tot_f1_pos": 6,
+       "tot_f1_prev": 4
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -1227,18 +1227,6 @@
        "tot_f1_prev": 4
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 168.0,
-       "wk_pos": 5,
-       "wk_f1": 10.0,
-       "tot_fantasy": 1567.0,
-       "tot_fantasy_pos": 6,
-       "tot_fantasy_prev": 6,
-       "tot_f1": 73.0,
-       "tot_f1_pos": 6,
-       "tot_f1_prev": 6
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 238.0,
        "wk_pos": 1,
@@ -1249,6 +1237,18 @@
        "tot_f1": 111.0,
        "tot_f1_pos": 2,
        "tot_f1_prev": 2
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 168.0,
+       "wk_pos": 5,
+       "wk_f1": 10.0,
+       "tot_fantasy": 1567.0,
+       "tot_fantasy_pos": 6,
+       "tot_fantasy_prev": 6,
+       "tot_f1": 73.0,
+       "tot_f1_pos": 6,
+       "tot_f1_prev": 6
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -1377,18 +1377,6 @@
        "tot_f1_prev": 5
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 375.0,
-       "wk_pos": 2,
-       "wk_f1": 18.0,
-       "tot_fantasy": 1942.0,
-       "tot_fantasy_pos": 5,
-       "tot_fantasy_prev": 6,
-       "tot_f1": 91.0,
-       "tot_f1_pos": 5,
-       "tot_f1_prev": 6
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 394.0,
        "wk_pos": 1,
@@ -1399,6 +1387,18 @@
        "tot_f1": 136.0,
        "tot_f1_pos": 1,
        "tot_f1_prev": 2
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 375.0,
+       "wk_pos": 2,
+       "wk_f1": 18.0,
+       "tot_fantasy": 1942.0,
+       "tot_fantasy_pos": 5,
+       "tot_fantasy_prev": 6,
+       "tot_f1": 91.0,
+       "tot_f1_pos": 5,
+       "tot_f1_prev": 6
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -1527,18 +1527,6 @@
        "tot_f1_prev": 6
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 220.0,
-       "wk_pos": 2,
-       "wk_f1": 18.0,
-       "tot_fantasy": 2162.0,
-       "tot_fantasy_pos": 4,
-       "tot_fantasy_prev": 5,
-       "tot_f1": 109.0,
-       "tot_f1_pos": 4,
-       "tot_f1_prev": 5
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 171.0,
        "wk_pos": 10,
@@ -1549,6 +1537,18 @@
        "tot_f1": 137.0,
        "tot_f1_pos": 1,
        "tot_f1_prev": 1
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 220.0,
+       "wk_pos": 2,
+       "wk_f1": 18.0,
+       "tot_fantasy": 2162.0,
+       "tot_fantasy_pos": 4,
+       "tot_fantasy_prev": 5,
+       "tot_f1": 109.0,
+       "tot_f1_pos": 4,
+       "tot_f1_prev": 5
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -1677,18 +1677,6 @@
        "tot_f1_prev": 6
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 231.0,
-       "wk_pos": 2,
-       "wk_f1": 18.0,
-       "tot_fantasy": 2393.0,
-       "tot_fantasy_pos": 4,
-       "tot_fantasy_prev": 4,
-       "tot_f1": 127.0,
-       "tot_f1_pos": 3,
-       "tot_f1_prev": 4
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 233.0,
        "wk_pos": 1,
@@ -1699,6 +1687,18 @@
        "tot_f1": 162.0,
        "tot_f1_pos": 1,
        "tot_f1_prev": 1
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 231.0,
+       "wk_pos": 2,
+       "wk_f1": 18.0,
+       "tot_fantasy": 2393.0,
+       "tot_fantasy_pos": 4,
+       "tot_fantasy_prev": 4,
+       "tot_f1": 127.0,
+       "tot_f1_pos": 3,
+       "tot_f1_prev": 4
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -1827,18 +1827,6 @@
        "tot_f1_prev": 7
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 212.0,
-       "wk_pos": 3,
-       "wk_f1": 15.0,
-       "tot_fantasy": 2605.0,
-       "tot_fantasy_pos": 2,
-       "tot_fantasy_prev": 4,
-       "tot_f1": 142.0,
-       "tot_f1_pos": 2,
-       "tot_f1_prev": 3
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 180.0,
        "wk_pos": 8,
@@ -1849,6 +1837,18 @@
        "tot_f1": 166.0,
        "tot_f1_pos": 1,
        "tot_f1_prev": 1
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 212.0,
+       "wk_pos": 3,
+       "wk_f1": 15.0,
+       "tot_fantasy": 2605.0,
+       "tot_fantasy_pos": 2,
+       "tot_fantasy_prev": 4,
+       "tot_f1": 142.0,
+       "tot_f1_pos": 2,
+       "tot_f1_prev": 3
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -1977,18 +1977,6 @@
        "tot_f1_prev": 6
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 260.0,
-       "wk_pos": 7,
-       "wk_f1": 6.0,
-       "tot_fantasy": 2865.0,
-       "tot_fantasy_pos": 3,
-       "tot_fantasy_prev": 2,
-       "tot_f1": 148.0,
-       "tot_f1_pos": 3,
-       "tot_f1_prev": 2
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 96.0,
        "wk_pos": 11,
@@ -1999,6 +1987,18 @@
        "tot_f1": 166.0,
        "tot_f1_pos": 1,
        "tot_f1_prev": 1
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 260.0,
+       "wk_pos": 7,
+       "wk_f1": 6.0,
+       "tot_fantasy": 2865.0,
+       "tot_fantasy_pos": 3,
+       "tot_fantasy_prev": 2,
+       "tot_f1": 148.0,
+       "tot_f1_pos": 3,
+       "tot_f1_prev": 2
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -2127,18 +2127,6 @@
        "tot_f1_prev": 5
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 198.0,
-       "wk_pos": 1,
-       "wk_f1": 25.0,
-       "tot_fantasy": 3063.0,
-       "tot_fantasy_pos": 3,
-       "tot_fantasy_prev": 3,
-       "tot_f1": 173.0,
-       "tot_f1_pos": 2,
-       "tot_f1_prev": 3
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 175.0,
        "wk_pos": 5,
@@ -2149,6 +2137,18 @@
        "tot_f1": 176.0,
        "tot_f1_pos": 1,
        "tot_f1_prev": 1
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 198.0,
+       "wk_pos": 1,
+       "wk_f1": 25.0,
+       "tot_fantasy": 3063.0,
+       "tot_fantasy_pos": 3,
+       "tot_fantasy_prev": 3,
+       "tot_f1": 173.0,
+       "tot_f1_pos": 2,
+       "tot_f1_prev": 3
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -2277,18 +2277,6 @@
        "tot_f1_prev": 5
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 208.0,
-       "wk_pos": 5,
-       "wk_f1": 10.0,
-       "tot_fantasy": 3271.0,
-       "tot_fantasy_pos": 3,
-       "tot_fantasy_prev": 3,
-       "tot_f1": 183.0,
-       "tot_f1_pos": 3,
-       "tot_f1_prev": 2
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 211.0,
        "wk_pos": 4,
@@ -2299,6 +2287,18 @@
        "tot_f1": 188.0,
        "tot_f1_pos": 2,
        "tot_f1_prev": 1
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 208.0,
+       "wk_pos": 5,
+       "wk_f1": 10.0,
+       "tot_fantasy": 3271.0,
+       "tot_fantasy_pos": 3,
+       "tot_fantasy_prev": 3,
+       "tot_f1": 183.0,
+       "tot_f1_pos": 3,
+       "tot_f1_prev": 2
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -2427,18 +2427,6 @@
        "tot_f1_prev": 5
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 208.0,
-       "wk_pos": 8,
-       "wk_f1": 4.0,
-       "tot_fantasy": 3479.0,
-       "tot_fantasy_pos": 4,
-       "tot_fantasy_prev": 3,
-       "tot_f1": 187.0,
-       "tot_f1_pos": 3,
-       "tot_f1_prev": 3
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 226.0,
        "wk_pos": 4,
@@ -2449,6 +2437,18 @@
        "tot_f1": 200.0,
        "tot_f1_pos": 2,
        "tot_f1_prev": 2
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 208.0,
+       "wk_pos": 8,
+       "wk_f1": 4.0,
+       "tot_fantasy": 3479.0,
+       "tot_fantasy_pos": 4,
+       "tot_fantasy_prev": 3,
+       "tot_f1": 187.0,
+       "tot_f1_pos": 3,
+       "tot_f1_prev": 3
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -2577,18 +2577,6 @@
        "tot_f1_prev": 5
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 355.0,
-       "wk_pos": 4,
-       "wk_f1": 12.0,
-       "tot_fantasy": 3834.0,
-       "tot_fantasy_pos": 2,
-       "tot_fantasy_prev": 4,
-       "tot_f1": 199.0,
-       "tot_f1_pos": 3,
-       "tot_f1_prev": 3
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 239.0,
        "wk_pos": 7,
@@ -2599,6 +2587,18 @@
        "tot_f1": 206.0,
        "tot_f1_pos": 2,
        "tot_f1_prev": 2
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 355.0,
+       "wk_pos": 4,
+       "wk_f1": 12.0,
+       "tot_fantasy": 3834.0,
+       "tot_fantasy_pos": 2,
+       "tot_fantasy_prev": 4,
+       "tot_f1": 199.0,
+       "tot_f1_pos": 3,
+       "tot_f1_prev": 3
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -2727,18 +2727,6 @@
        "tot_f1_prev": 4
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 211.0,
-       "wk_pos": 7,
-       "wk_f1": 6.0,
-       "tot_fantasy": 4045.0,
-       "tot_fantasy_pos": 3,
-       "tot_fantasy_prev": 2,
-       "tot_f1": 205.0,
-       "tot_f1_pos": 3,
-       "tot_f1_prev": 3
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 241.0,
        "wk_pos": 2,
@@ -2749,6 +2737,18 @@
        "tot_f1": 224.0,
        "tot_f1_pos": 2,
        "tot_f1_prev": 2
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 211.0,
+       "wk_pos": 7,
+       "wk_f1": 6.0,
+       "tot_fantasy": 4045.0,
+       "tot_fantasy_pos": 3,
+       "tot_fantasy_prev": 2,
+       "tot_f1": 205.0,
+       "tot_f1_pos": 3,
+       "tot_f1_prev": 3
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -2877,18 +2877,6 @@
        "tot_f1_prev": 4
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 252.0,
-       "wk_pos": 1,
-       "wk_f1": 25.0,
-       "tot_fantasy": 4297.0,
-       "tot_fantasy_pos": 2,
-       "tot_fantasy_prev": 3,
-       "tot_f1": 230.0,
-       "tot_f1_pos": 3,
-       "tot_f1_prev": 3
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 197.0,
        "wk_pos": 6,
@@ -2899,6 +2887,18 @@
        "tot_f1": 232.0,
        "tot_f1_pos": 2,
        "tot_f1_prev": 2
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 252.0,
+       "wk_pos": 1,
+       "wk_f1": 25.0,
+       "tot_fantasy": 4297.0,
+       "tot_fantasy_pos": 2,
+       "tot_fantasy_prev": 3,
+       "tot_f1": 230.0,
+       "tot_f1_pos": 3,
+       "tot_f1_prev": 3
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -3027,18 +3027,6 @@
        "tot_f1_prev": 4
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 229.0,
-       "wk_pos": 4,
-       "wk_f1": 12.0,
-       "tot_fantasy": 4526.0,
-       "tot_fantasy_pos": 2,
-       "tot_fantasy_prev": 2,
-       "tot_f1": 242.0,
-       "tot_f1_pos": 3,
-       "tot_f1_prev": 3
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 321.0,
        "wk_pos": 1,
@@ -3049,6 +3037,18 @@
        "tot_f1": 257.0,
        "tot_f1_pos": 2,
        "tot_f1_prev": 2
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 229.0,
+       "wk_pos": 4,
+       "wk_f1": 12.0,
+       "tot_fantasy": 4526.0,
+       "tot_fantasy_pos": 2,
+       "tot_fantasy_prev": 2,
+       "tot_f1": 242.0,
+       "tot_f1_pos": 3,
+       "tot_f1_prev": 3
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -3177,18 +3177,6 @@
        "tot_f1_prev": 4
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 255.0,
-       "wk_pos": 3,
-       "wk_f1": 15.0,
-       "tot_fantasy": 4781.0,
-       "tot_fantasy_pos": 2,
-       "tot_fantasy_prev": 2,
-       "tot_f1": 257.0,
-       "tot_f1_pos": 3,
-       "tot_f1_prev": 3
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 231.0,
        "wk_pos": 7,
@@ -3199,6 +3187,18 @@
        "tot_f1": 263.0,
        "tot_f1_pos": 2,
        "tot_f1_prev": 2
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 255.0,
+       "wk_pos": 3,
+       "wk_f1": 15.0,
+       "tot_fantasy": 4781.0,
+       "tot_fantasy_pos": 2,
+       "tot_fantasy_prev": 2,
+       "tot_f1": 257.0,
+       "tot_f1_pos": 3,
+       "tot_f1_prev": 3
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -3327,18 +3327,6 @@
        "tot_f1_prev": 4
       },
       {
-       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 181.0,
-       "wk_pos": 6,
-       "wk_f1": 8.0,
-       "tot_fantasy": 4962.0,
-       "tot_fantasy_pos": 2,
-       "tot_fantasy_prev": 2,
-       "tot_f1": 265.0,
-       "tot_f1_pos": 3,
-       "tot_f1_prev": 3
-      },
-      {
        "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
        "wk_fantasy": 244.0,
        "wk_pos": 2,
@@ -3349,6 +3337,18 @@
        "tot_f1": 281.0,
        "tot_f1_pos": 2,
        "tot_f1_prev": 2
+      },
+      {
+       "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
+       "wk_fantasy": 181.0,
+       "wk_pos": 6,
+       "wk_f1": 8.0,
+       "tot_fantasy": 4962.0,
+       "tot_fantasy_pos": 2,
+       "tot_fantasy_prev": 2,
+       "tot_f1": 265.0,
+       "tot_f1_pos": 3,
+       "tot_f1_prev": 3
       },
       {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
@@ -3454,83 +3454,83 @@
      "rows": [
       {
        "key": "4a80de80-11a4-11f1-bd50-f12b35c615d5-0-231782919:1",
-       "wk_fantasy": 73.0,
-       "wk_pos": 2,
-       "wk_f1": 18.0,
-       "tot_fantasy": 5202.0,
+       "wk_fantasy": 215.0,
+       "wk_pos": 4,
+       "wk_f1": 12.0,
+       "tot_fantasy": 5344.0,
        "tot_fantasy_pos": 1,
        "tot_fantasy_prev": 1,
-       "tot_f1": 335.0,
+       "tot_f1": 329.0,
        "tot_f1_pos": 1,
        "tot_f1_prev": 1
       },
       {
        "key": "56a7c1ea-1174-11f1-82b5-b37f1d54e5d0-0-203609872:1",
-       "wk_fantasy": 68.0,
-       "wk_pos": 4,
-       "wk_f1": 12.0,
-       "tot_fantasy": 4983.0,
-       "tot_fantasy_pos": 3,
+       "wk_fantasy": 292.0,
+       "wk_pos": 3,
+       "wk_f1": 15.0,
+       "tot_fantasy": 5207.0,
+       "tot_fantasy_pos": 2,
        "tot_fantasy_prev": 3,
-       "tot_f1": 251.0,
+       "tot_f1": 254.0,
        "tot_f1_pos": 4,
        "tot_f1_prev": 4
       },
       {
+       "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
+       "wk_fantasy": 304.0,
+       "wk_pos": 2,
+       "wk_f1": 18.0,
+       "tot_fantasy": 5165.0,
+       "tot_fantasy_pos": 3,
+       "tot_fantasy_prev": 4,
+       "tot_f1": 299.0,
+       "tot_f1_pos": 2,
+       "tot_f1_prev": 2
+      },
+      {
        "key": "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1",
-       "wk_fantasy": 65.0,
+       "wk_fantasy": 194.0,
        "wk_pos": 5,
        "wk_f1": 10.0,
-       "tot_fantasy": 5027.0,
-       "tot_fantasy_pos": 2,
+       "tot_fantasy": 5156.0,
+       "tot_fantasy_pos": 4,
        "tot_fantasy_prev": 2,
        "tot_f1": 275.0,
        "tot_f1_pos": 3,
        "tot_f1_prev": 3
       },
       {
-       "key": "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1",
-       "wk_fantasy": 62.0,
-       "wk_pos": 6,
-       "wk_f1": 8.0,
-       "tot_fantasy": 4923.0,
-       "tot_fantasy_pos": 4,
-       "tot_fantasy_prev": 4,
-       "tot_f1": 289.0,
-       "tot_f1_pos": 2,
-       "tot_f1_prev": 2
-      },
-      {
        "key": "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3",
-       "wk_fantasy": 92.0,
+       "wk_fantasy": 362.0,
        "wk_pos": 1,
        "wk_f1": 25.0,
-       "tot_fantasy": 4619.0,
-       "tot_fantasy_pos": 7,
+       "tot_fantasy": 4889.0,
+       "tot_fantasy_pos": 5,
        "tot_fantasy_prev": 7,
        "tot_f1": 204.0,
-       "tot_f1_pos": 6,
+       "tot_f1_pos": 5,
        "tot_f1_prev": 8
       },
       {
        "key": "61340bae-117a-11f1-813b-35115d49f57d-0-156161074:1",
-       "wk_fantasy": 70.0,
-       "wk_pos": 3,
-       "wk_f1": 15.0,
-       "tot_fantasy": 4727.0,
-       "tot_fantasy_pos": 5,
+       "wk_fantasy": 120.0,
+       "wk_pos": 10,
+       "wk_f1": 1.0,
+       "tot_fantasy": 4777.0,
+       "tot_fantasy_pos": 6,
        "tot_fantasy_prev": 5,
-       "tot_f1": 214.0,
-       "tot_f1_pos": 5,
+       "tot_f1": 200.0,
+       "tot_f1_pos": 6,
        "tot_f1_prev": 5
       },
       {
        "key": "fb8b0a90-1175-11f1-a3fa-87fe5ee26551-0-178269622:1",
-       "wk_fantasy": 61.0,
+       "wk_fantasy": 162.0,
        "wk_pos": 7,
        "wk_f1": 6.0,
-       "tot_fantasy": 4636.0,
-       "tot_fantasy_pos": 6,
+       "tot_fantasy": 4737.0,
+       "tot_fantasy_pos": 7,
        "tot_fantasy_prev": 6,
        "tot_f1": 189.0,
        "tot_f1_pos": 7,
@@ -3538,10 +3538,10 @@
       },
       {
        "key": "77c68d94-1583-11f1-af1a-8b3951234cf3-0-169376748:1",
-       "wk_fantasy": 44.0,
+       "wk_fantasy": 148.0,
        "wk_pos": 9,
        "wk_f1": 2.0,
-       "tot_fantasy": 4567.0,
+       "tot_fantasy": 4671.0,
        "tot_fantasy_pos": 8,
        "tot_fantasy_prev": 8,
        "tot_f1": 181.0,
@@ -3550,34 +3550,34 @@
       },
       {
        "key": "a5f1a9b4-1935-11f1-8584-91067885f997-0-232492641:1",
-       "wk_fantasy": 41.0,
-       "wk_pos": 10,
-       "wk_f1": 1.0,
-       "tot_fantasy": 4432.0,
+       "wk_fantasy": 159.0,
+       "wk_pos": 8,
+       "wk_f1": 4.0,
+       "tot_fantasy": 4550.0,
        "tot_fantasy_pos": 9,
        "tot_fantasy_prev": 9,
-       "tot_f1": 151.0,
+       "tot_f1": 154.0,
        "tot_f1_pos": 9,
        "tot_f1_prev": 9
       },
       {
        "key": "94862ad6-199b-11f1-a02c-19558e7ce9a4-0-232604136:1",
-       "wk_fantasy": 60.0,
-       "wk_pos": 8,
-       "wk_f1": 4.0,
-       "tot_fantasy": 4204.0,
+       "wk_fantasy": 117.0,
+       "wk_pos": 11,
+       "wk_f1": 0.0,
+       "tot_fantasy": 4261.0,
        "tot_fantasy_pos": 10,
        "tot_fantasy_prev": 10,
-       "tot_f1": 108.0,
+       "tot_f1": 104.0,
        "tot_f1_pos": 10,
        "tot_f1_prev": 10
       },
       {
        "key": "b956b656-1175-11f1-a35e-39ea15b0f4ef-0-156161037:1",
-       "wk_fantasy": 35.0,
-       "wk_pos": 11,
+       "wk_fantasy": 108.0,
+       "wk_pos": 12,
        "wk_f1": 0.0,
-       "tot_fantasy": 3440.0,
+       "tot_fantasy": 3513.0,
        "tot_fantasy_pos": 11,
        "tot_fantasy_prev": 11,
        "tot_f1": 67.0,
@@ -3586,13 +3586,13 @@
       },
       {
        "key": "7a3dba86-1176-11f1-bfd8-89ad6103548b-0-156160983:1",
-       "wk_fantasy": 24.0,
-       "wk_pos": 12,
-       "wk_f1": 0.0,
-       "tot_fantasy": 3060.0,
+       "wk_fantasy": 187.0,
+       "wk_pos": 6,
+       "wk_f1": 8.0,
+       "tot_fantasy": 3223.0,
        "tot_fantasy_pos": 12,
        "tot_fantasy_prev": 12,
-       "tot_f1": 87.0,
+       "tot_f1": 95.0,
        "tot_f1_pos": 11,
        "tot_f1_prev": 11
       }
@@ -3603,19 +3603,20 @@
    "stats": {
     "4a80de80-11a4-11f1-bd50-f12b35c615d5-0-231782919:1": {
      "wins": 5,
-     "podiums": 11,
+     "podiums": 10,
      "scoring": 23,
      "weekends": 23,
-     "fantasy": 5202.0,
-     "f1": 335.0,
+     "fantasy": 5344.0,
+     "f1": 329.0,
      "fantasy_pos": 1,
      "f1_pos": 1,
      "best_fantasy": 414.0,
      "best_race": 2,
-     "avg_fantasy": 226.17,
+     "avg_fantasy": 232.35,
      "analysis": [
-      "1° in entrambe le classifiche, con 46 punti gara e 175 fantapunti di vantaggio sul secondo.",
-      "5 weekend vinti, 11 podi (il record della lega).",
+      "1° in entrambe le classifiche, con 30 punti gara e 137 fantapunti di vantaggio sul secondo.",
+      "5 weekend vinti, 10 podi (il record della lega).",
+      "In crescita nella seconda metà della stagione (+25,6 fantapunti di media a weekend).",
       "Ha guidato la classifica punti gara per 9 weekend.",
       "Miglior weekend: Chinese GP (414); peggiore: Monaco GP (57).",
       "Punti gara in tutti i 23 weekend."
@@ -3623,22 +3624,43 @@
     },
     "56a7c1ea-1174-11f1-82b5-b37f1d54e5d0-0-203609872:1": {
      "wins": 3,
-     "podiums": 7,
+     "podiums": 8,
      "scoring": 23,
      "weekends": 23,
-     "fantasy": 4983.0,
-     "f1": 251.0,
-     "fantasy_pos": 3,
+     "fantasy": 5207.0,
+     "f1": 254.0,
+     "fantasy_pos": 2,
      "f1_pos": 4,
      "best_fantasy": 438.0,
      "best_race": 2,
-     "avg_fantasy": 216.65,
+     "avg_fantasy": 226.39,
      "analysis": [
-      "4° nei punti gara (251) e 3° nei fantapunti (4983).",
-      "3 weekend vinti, 7 podi.",
+      "4° nei punti gara (254) e 2° nei fantapunti (5207).",
+      "3 weekend vinti, 8 podi.",
+      "In crescita nella seconda metà della stagione (+42,6 fantapunti di media a weekend).",
       "Risalito dall'8° posto dopo il primo weekend al 4°.",
-      "Miglior weekend: Chinese GP (438); peggiore: Abu Dhabi GP (68).",
+      "Miglior weekend: Chinese GP (438); peggiore: Monaco GP (76).",
       "Punti gara in tutti i 23 weekend."
+     ]
+    },
+    "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1": {
+     "wins": 6,
+     "podiums": 10,
+     "scoring": 22,
+     "weekends": 23,
+     "fantasy": 5165.0,
+     "f1": 299.0,
+     "fantasy_pos": 3,
+     "f1_pos": 2,
+     "best_fantasy": 394.0,
+     "best_race": 9,
+     "avg_fantasy": 224.57,
+     "analysis": [
+      "2° nei punti gara (299) e 3° nei fantapunti (5165).",
+      "Più weekend vinti della lega (6), 10 podi (il record della lega).",
+      "Ha guidato la classifica punti gara per 7 weekend.",
+      "Miglior weekend: British GP (394); peggiore: Italian GP (96).",
+      "Punti gara in 22 weekend su 23."
      ]
     },
     "38073a84-1176-11f1-ab76-5d5c886f6f39-0-136797047:1": {
@@ -3646,40 +3668,19 @@
      "podiums": 10,
      "scoring": 21,
      "weekends": 23,
-     "fantasy": 5027.0,
+     "fantasy": 5156.0,
      "f1": 275.0,
-     "fantasy_pos": 2,
+     "fantasy_pos": 4,
      "f1_pos": 3,
      "best_fantasy": 375.0,
      "best_race": 9,
-     "avg_fantasy": 218.57,
+     "avg_fantasy": 224.17,
      "analysis": [
-      "3° nei punti gara (275) e 2° nei fantapunti (5027).",
-      "3 weekend vinti, 10 podi.",
+      "3° nei punti gara (275) e 4° nei fantapunti (5156).",
+      "3 weekend vinti, 10 podi (il record della lega).",
       "Risalito dal 12° posto dopo il primo weekend al 3°.",
-      "Miglior weekend: British GP (375); peggiore: Abu Dhabi GP (65).",
+      "Miglior weekend: British GP (375); peggiore: Barcelona GP (99).",
       "Punti gara in 21 weekend su 23."
-     ]
-    },
-    "6643c4a4-117f-11f1-be13-5557416cc632-0-211786406:1": {
-     "wins": 6,
-     "podiums": 9,
-     "scoring": 22,
-     "weekends": 23,
-     "fantasy": 4923.0,
-     "f1": 289.0,
-     "fantasy_pos": 4,
-     "f1_pos": 2,
-     "best_fantasy": 394.0,
-     "best_race": 9,
-     "avg_fantasy": 214.04,
-     "analysis": [
-      "2° nei punti gara (289) e 4° nei fantapunti (4923).",
-      "Più weekend vinti della lega (6), 9 podi.",
-      "In calo nella seconda metà della stagione (-25,4 fantapunti di media a weekend).",
-      "Ha guidato la classifica punti gara per 7 weekend.",
-      "Miglior weekend: British GP (394); peggiore: Abu Dhabi GP (62).",
-      "Punti gara in 22 weekend su 23."
      ]
     },
     "3fecba9c-1178-11f1-bec4-d5465edddecf-0-34910116:3": {
@@ -3687,39 +3688,38 @@
      "podiums": 6,
      "scoring": 22,
      "weekends": 23,
-     "fantasy": 4619.0,
+     "fantasy": 4889.0,
      "f1": 204.0,
-     "fantasy_pos": 7,
-     "f1_pos": 6,
-     "best_fantasy": 353.0,
-     "best_race": 2,
-     "avg_fantasy": 200.83,
+     "fantasy_pos": 5,
+     "f1_pos": 5,
+     "best_fantasy": 362.0,
+     "best_race": 23,
+     "avg_fantasy": 212.57,
      "analysis": [
-      "6° nei punti gara (204) e 7° nei fantapunti (4619).",
+      "5° nei punti gara (204) e 5° nei fantapunti (4889).",
       "2 weekend vinti, 6 podi.",
-      "In crescita nella seconda metà della stagione (+29,3 fantapunti di media a weekend, il miglioramento più grande della lega).",
-      "Miglior weekend: Chinese GP (353); peggiore: Monaco GP (9).",
+      "In crescita nella seconda metà della stagione (+51,8 fantapunti di media a weekend, il miglioramento più grande della lega).",
+      "Miglior weekend: Abu Dhabi GP (362); peggiore: Monaco GP (9).",
       "Punti gara in 22 weekend su 23."
      ]
     },
     "61340bae-117a-11f1-813b-35115d49f57d-0-156161074:1": {
      "wins": 1,
-     "podiums": 6,
+     "podiums": 5,
      "scoring": 22,
      "weekends": 23,
-     "fantasy": 4727.0,
-     "f1": 214.0,
-     "fantasy_pos": 5,
-     "f1_pos": 5,
+     "fantasy": 4777.0,
+     "f1": 200.0,
+     "fantasy_pos": 6,
+     "f1_pos": 6,
      "best_fantasy": 447.0,
      "best_race": 2,
-     "avg_fantasy": 205.52,
+     "avg_fantasy": 207.7,
      "analysis": [
-      "5° nei punti gara (214) e 5° nei fantapunti (4727).",
-      "1 weekend vinto, 6 podi.",
-      "Con il peggior weekend più alto della lega (70).",
+      "6° nei punti gara (200) e 6° nei fantapunti (4777).",
+      "1 weekend vinto, 5 podi.",
       "Ha guidato la classifica punti gara per 1 weekend.",
-      "Miglior weekend: Chinese GP (447, il migliore della lega); peggiore: Abu Dhabi GP (70).",
+      "Miglior weekend: Chinese GP (447, il migliore della lega); peggiore: Barcelona GP (111).",
       "Punti gara in 22 weekend su 23."
      ]
     },
@@ -3728,19 +3728,19 @@
      "podiums": 5,
      "scoring": 21,
      "weekends": 23,
-     "fantasy": 4636.0,
+     "fantasy": 4737.0,
      "f1": 189.0,
-     "fantasy_pos": 6,
+     "fantasy_pos": 7,
      "f1_pos": 7,
      "best_fantasy": 355.0,
      "best_race": 2,
-     "avg_fantasy": 201.57,
+     "avg_fantasy": 205.96,
      "analysis": [
-      "7° nei punti gara (189) e 6° nei fantapunti (4636).",
+      "7° nei punti gara (189) e 7° nei fantapunti (4737).",
       "Nessun weekend vinto, 5 podi.",
-      "Il più regolare della lega.",
+      "Il più regolare della lega, con il peggior weekend più alto della lega (130).",
       "Risalito dal 10° posto dopo il primo weekend al 7°.",
-      "Miglior weekend: Chinese GP (355); peggiore: Abu Dhabi GP (61).",
+      "Miglior weekend: Chinese GP (355); peggiore: Barcelona GP (130).",
       "Punti gara in 21 weekend su 23."
      ]
     },
@@ -3749,20 +3749,20 @@
      "podiums": 7,
      "scoring": 22,
      "weekends": 23,
-     "fantasy": 4567.0,
+     "fantasy": 4671.0,
      "f1": 181.0,
      "fantasy_pos": 8,
      "f1_pos": 8,
      "best_fantasy": 404.0,
      "best_race": 2,
-     "avg_fantasy": 198.57,
+     "avg_fantasy": 203.09,
      "analysis": [
-      "8° nei punti gara (181) e 8° nei fantapunti (4567).",
+      "8° nei punti gara (181) e 8° nei fantapunti (4671).",
       "1 weekend vinto, 7 podi.",
-      "In calo nella seconda metà della stagione (-47,7 fantapunti di media a weekend, il calo più forte della lega).",
+      "In calo nella seconda metà della stagione (-39 fantapunti di media a weekend).",
       "Il più discontinuo della lega.",
       "Sceso dal 2° posto dopo il primo weekend all'8°, ha guidato la classifica punti gara per 6 weekend.",
-      "Miglior weekend: Chinese GP (404); peggiore: Abu Dhabi GP (44).",
+      "Miglior weekend: Chinese GP (404); peggiore: Monaco GP (78).",
       "Punti gara in 22 weekend su 23."
      ]
     },
@@ -3771,38 +3771,38 @@
      "podiums": 4,
      "scoring": 20,
      "weekends": 23,
-     "fantasy": 4432.0,
-     "f1": 151.0,
+     "fantasy": 4550.0,
+     "f1": 154.0,
      "fantasy_pos": 9,
      "f1_pos": 9,
      "best_fantasy": 430.0,
      "best_race": 2,
-     "avg_fantasy": 192.7,
+     "avg_fantasy": 197.83,
      "analysis": [
-      "9° nei punti gara (151) e 9° nei fantapunti (4432).",
+      "9° nei punti gara (154) e 9° nei fantapunti (4550).",
       "Nessun weekend vinto, 4 podi.",
-      "Miglior weekend: Chinese GP (430); peggiore: Abu Dhabi GP (41).",
+      "Miglior weekend: Chinese GP (430); peggiore: Barcelona GP (89).",
       "Punti gara in 20 weekend su 23."
      ]
     },
     "94862ad6-199b-11f1-a02c-19558e7ce9a4-0-232604136:1": {
      "wins": 1,
      "podiums": 1,
-     "scoring": 14,
+     "scoring": 13,
      "weekends": 23,
-     "fantasy": 4204.0,
-     "f1": 108.0,
+     "fantasy": 4261.0,
+     "f1": 104.0,
      "fantasy_pos": 10,
      "f1_pos": 10,
      "best_fantasy": 424.0,
      "best_race": 2,
-     "avg_fantasy": 182.78,
+     "avg_fantasy": 185.26,
      "analysis": [
-      "10° nei punti gara (108) e 10° nei fantapunti (4204).",
+      "10° nei punti gara (104) e 10° nei fantapunti (4261).",
       "1 weekend vinto, 1 podio.",
-      "In crescita nella seconda metà della stagione (+29,2 fantapunti di media a weekend).",
+      "In crescita nella seconda metà della stagione (+34 fantapunti di media a weekend).",
       "Miglior weekend: Chinese GP (424); peggiore: Barcelona GP (54).",
-      "Punti gara in 14 weekend su 23."
+      "Punti gara in 13 weekend su 23."
      ]
     },
     "b956b656-1175-11f1-a35e-39ea15b0f4ef-0-156161037:1": {
@@ -3810,17 +3810,17 @@
      "podiums": 1,
      "scoring": 10,
      "weekends": 23,
-     "fantasy": 3440.0,
+     "fantasy": 3513.0,
      "f1": 67.0,
      "fantasy_pos": 11,
      "f1_pos": 12,
      "best_fantasy": 353.0,
      "best_race": 2,
-     "avg_fantasy": 149.57,
+     "avg_fantasy": 152.74,
      "analysis": [
-      "12° nei punti gara (67) e 11° nei fantapunti (3440).",
+      "12° nei punti gara (67) e 11° nei fantapunti (3513).",
       "1 weekend vinto, 1 podio.",
-      "In calo nella seconda metà della stagione (-46,1 fantapunti di media a weekend).",
+      "In calo nella seconda metà della stagione (-40,1 fantapunti di media a weekend, il calo più forte della lega).",
       "Sceso dal 6° posto dopo il primo weekend al 12°.",
       "Miglior weekend: Chinese GP (353); peggiore: Monaco GP (1).",
       "Punti gara in 10 weekend su 23."
@@ -3829,38 +3829,25 @@
     "7a3dba86-1176-11f1-bfd8-89ad6103548b-0-156160983:1": {
      "wins": 1,
      "podiums": 2,
-     "scoring": 11,
+     "scoring": 12,
      "weekends": 23,
-     "fantasy": 3060.0,
-     "f1": 87.0,
+     "fantasy": 3223.0,
+     "f1": 95.0,
      "fantasy_pos": 12,
      "f1_pos": 11,
      "best_fantasy": 259.0,
      "best_race": 21,
-     "avg_fantasy": 133.04,
+     "avg_fantasy": 140.13,
      "analysis": [
-      "11° nei punti gara (87) e 12° nei fantapunti (3060).",
+      "11° nei punti gara (95) e 12° nei fantapunti (3223).",
       "1 weekend vinto, 2 podi.",
       "Sceso dal 5° posto dopo il primo weekend all'11°.",
       "Miglior weekend: Las Vegas GP (259); peggiore: Monaco GP (13).",
-      "Punti gara in 11 weekend su 23."
+      "Punti gara in 12 weekend su 23."
      ]
     }
    },
-   "warnings": [
-    "Miriana Tota: la somma dei weekend (5202) differisce dal totale ufficiale (5269); possibili penalita' o gare non conteggiate.",
-    "Marco Tondolo: la somma dei weekend (4983) differisce dal totale ufficiale (5127); possibili penalita' o gare non conteggiate.",
-    "Francesco Novia: la somma dei weekend (5027) differisce dal totale ufficiale (5096); possibili penalita' o gare non conteggiate.",
-    "Anita Bruschi: la somma dei weekend (4923) differisce dal totale ufficiale (5095); possibili penalita' o gare non conteggiate.",
-    "Giuseppe Campana: la somma dei weekend (4619) differisce dal totale ufficiale (4816); possibili penalita' o gare non conteggiate.",
-    "Gianfranco Salvemini: la somma dei weekend (4727) differisce dal totale ufficiale (4712); possibili penalita' o gare non conteggiate.",
-    "Francesco De Lucia: la somma dei weekend (4636) differisce dal totale ufficiale (4685); possibili penalita' o gare non conteggiate.",
-    "Pasquale Miani: la somma dei weekend (4567) differisce dal totale ufficiale (4612); possibili penalita' o gare non conteggiate.",
-    "Elisa Lops: la somma dei weekend (4432) differisce dal totale ufficiale (4488); possibili penalita' o gare non conteggiate.",
-    "Davide Tota: la somma dei weekend (4204) differisce dal totale ufficiale (4195); possibili penalita' o gare non conteggiate.",
-    "Phaelo Bean: la somma dei weekend (3440) differisce dal totale ufficiale (3460); possibili penalita' o gare non conteggiate.",
-    "Alfonso U criminoil: la somma dei weekend (3060) differisce dal totale ufficiale (3140); possibili penalita' o gare non conteggiate."
-   ],
+   "warnings": [],
    "champion": "4a80de80-11a4-11f1-bd50-f12b35c615d5-0-231782919:1",
    "champion_fantasy": "4a80de80-11a4-11f1-bd50-f12b35c615d5-0-231782919:1"
   }
